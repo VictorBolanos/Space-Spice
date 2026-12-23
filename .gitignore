@@ -1,0 +1,7 @@
+# rgsync
+.rgsync/
+*.rgsync-tmp
+__pycache__/
+
+# Copies of the gadget: over the 100 MB that GitHub takes
+*.rgadget
