@@ -150,7 +150,7 @@ La pantalla es solo una parte: la placa es el cuadro de mandos de la nave.
 Retro Gadgets no se puede ejecutar sin abrirlo, así que el proyecto tiene su propio **simulador**: ejecuta el Lua real del juego contra una copia estricta del hardware. Un LED fuera de rango, una celda que no existe o un texto que no cabe es un error. Solo necesita [Node.js](https://nodejs.org); no hay nada que instalar.
 
 ```bash
-node tools/sim/check.js                      # todas las comprobaciones: reglas, textos, guardado, viajes enteros, botones al azar
+node tools/sim/check.js                      # todas las comprobaciones
 node tools/sim/play.js balance 6 2 normal    # los bots juegan 6 viajes con cada nave en Normal
 node tools/sim/play.js shots ../shots 1      # un viaje con una captura de cada pantalla
 ```

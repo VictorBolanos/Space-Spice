@@ -40,13 +40,13 @@ Pick a ship, plan a route across each star and fight in real time. Aim at the hu
 
 | | Ship | Hull | Evasion | Weapons | System |
 |:---:|---|:---:|:---:|---|---|
-| <img src="docs/media/ships/1.png" alt="Blue Marbel"> | **Blue Marbel**<br>Three guns and a shield | 30 | 16 % | Turbo Bullet, Turbo Bullet, Ion Lance | Shield Generator |
-| <img src="docs/media/ships/2.png" alt="Vine Sanguine"> | **Vine Sanguine**<br>It heals and hits hard | 30 | 16 % | Laser Punch, Turbo Bullet | Repair Arm |
-| <img src="docs/media/ships/3.png" alt="Avil Predator"> | **Avil Predator**<br>Hard to hit, throws junk | 28 | 24 % | Debris Launcher, Turbo Bullet | Big Nozzle |
-| <img src="docs/media/ships/4.png" alt="Copper Titan"> | **Copper Titan**<br>Slow tank, burns holes | 25 | 8 % | Magma Mortar, Turbo Bullet | Flak Drone |
-| <img src="docs/media/ships/5.png" alt="Jade Phantom"> | **Jade Phantom**<br>Thin hull, homing missiles | 18 | 22 % | Twin Seekers, Shock Coil | Overclocker |
-| <img src="docs/media/ships/6.png" alt="Cobalt Lancer"> | **Cobalt Lancer**<br>Sniper, shields are air | 30 | 26 % | Rail Needle, Turbo Bullet, Shock Coil | Targeting Array |
-| <img src="docs/media/ships/7.png" alt="Onyx Warden"> | **Onyx Warden**<br>Acid, bullets and a drone | 24 | 10 % | Gatling Storm, Acid Sprayer | Attack Drone |
+| <img src="docs/media/ships/1.png" alt="Blue Marbel"> | **Blue Marbel**<br>Three guns and a shield | 30 | 16% | Turbo Bullet, Turbo Bullet, Ion Lance | Shield Generator |
+| <img src="docs/media/ships/2.png" alt="Vine Sanguine"> | **Vine Sanguine**<br>It heals and hits hard | 30 | 16% | Laser Punch, Turbo Bullet | Repair Arm |
+| <img src="docs/media/ships/3.png" alt="Avil Predator"> | **Avil Predator**<br>Hard to hit, throws junk | 28 | 24% | Debris Launcher, Turbo Bullet | Big Nozzle |
+| <img src="docs/media/ships/4.png" alt="Copper Titan"> | **Copper Titan**<br>Slow tank, burns holes | 25 | 8% | Magma Mortar, Turbo Bullet | Flak Drone |
+| <img src="docs/media/ships/5.png" alt="Jade Phantom"> | **Jade Phantom**<br>Thin hull, homing missiles | 18 | 22% | Twin Seekers, Shock Coil | Overclocker |
+| <img src="docs/media/ships/6.png" alt="Cobalt Lancer"> | **Cobalt Lancer**<br>Sniper, shields are air | 30 | 26% | Rail Needle, Turbo Bullet, Shock Coil | Targeting Array |
+| <img src="docs/media/ships/7.png" alt="Onyx Warden"> | **Onyx Warden**<br>Acid, bullets and a drone | 24 | 10% | Gatling Storm, Acid Sprayer | Attack Drone |
 
 ## The final bosses
 
@@ -74,21 +74,21 @@ The number on each icon is the energy it uses. The better weapons do not use mor
 
 | | Weapon | Energy | Damage | Accuracy | Load | Price | |
 |:---:|---|:---:|:---:|:---:|:---:|:---:|---|
-| <img src="docs/media/icons/weapon0.png" alt=""> | **Turbo Bullet** | 1 | 1 | 85 % | 2.4 s | 80 | Cheap and quick. Shields stop it. |
-| <img src="docs/media/icons/weapon1.png" alt=""> | **Neutron Beam** | 2 | 1 | 92 % | 4 s | 130 | Ignores shields. Breaks parts at once. |
-| <img src="docs/media/icons/weapon2.png" alt=""> | **Laser Punch** | 2 | 2 | 92 % | 4 s | 160 | Instant and precise. |
-| <img src="docs/media/icons/weapon3.png" alt=""> | **Slow Launcher** | 2 | 5 | 78 % | 6.2 s | 290 | One rocket, one big hole. |
-| <img src="docs/media/icons/weapon4.png" alt=""> | **Debris Launcher** | 2 | 1 × 3 | 76 % | 4.4 s | 140 | Throws 3 pieces of junk at a time. |
-| <img src="docs/media/icons/weapon5.png" alt=""> | **Shock Coil** | 1 | 1 | 90 % | 4.2 s | 90 | Kills shields. Delays the enemy guns. |
-| <img src="docs/media/icons/weapon6.png" alt=""> | **Twin Seekers** | 2 | 1 × 2 | 94 % | 4.2 s | 150 | 2 missiles nobody can dodge. |
-| <img src="docs/media/icons/weapon7.png" alt=""> | **Blood Siphon** | 2 | 2 | 88 % | 5 s | 180 | Each hit gives you 1 hull point. |
-| <img src="docs/media/icons/weapon8.png" alt=""> | **Magma Mortar** | 2 | 2 | 80 % | 6.2 s | 270 | The fire burns 4 more hull points. |
-| <img src="docs/media/icons/weapon9.png" alt=""> | **Rail Needle** | 2 | 3 | 94 % | 5 s | 320 | Goes through any shield. |
-| <img src="docs/media/icons/weapon10.png" alt=""> | **Gatling Storm** | 2 | 1 × 5 | 55 % | 5 s | 170 | A burst of 5 bullets. Some will hit. |
-| <img src="docs/media/icons/weapon11.png" alt=""> | **Ion Lance** | 2 | 1 | 90 % | 5 s | 150 | Freezes the enemy guns for 3 s. |
-| <img src="docs/media/icons/weapon12.png" alt=""> | **Cluster Bomb** | 2 | 3 | 82 % | 6.4 s | 280 | And 2 damage to all the other enemies. |
-| <img src="docs/media/icons/weapon13.png" alt=""> | **Acid Sprayer** | 1 | 1 | 90 % | 5 s | 120 | For 6 s, each hit on it does 1 more. |
-| <img src="docs/media/icons/weapon14.png" alt=""> | **Plasma Fork** | 2 | 2 × 2 | 84 % | 5.4 s | 330 | Two heavy bolts at a time. |
+| <img src="docs/media/icons/weapon0.png" alt=""> | **Turbo Bullet** | 1 | 1 | 85% | 2.4 s | 80 | Cheap and quick. Shields stop it. |
+| <img src="docs/media/icons/weapon1.png" alt=""> | **Neutron Beam** | 2 | 1 | 92% | 4 s | 130 | Ignores shields. Breaks parts at once. |
+| <img src="docs/media/icons/weapon2.png" alt=""> | **Laser Punch** | 2 | 2 | 92% | 4 s | 160 | Instant and precise. |
+| <img src="docs/media/icons/weapon3.png" alt=""> | **Slow Launcher** | 2 | 5 | 78% | 6.2 s | 290 | One rocket, one big hole. |
+| <img src="docs/media/icons/weapon4.png" alt=""> | **Debris Launcher** | 2 | 1 × 3 | 76% | 4.4 s | 140 | Throws 3 pieces of junk at a time. |
+| <img src="docs/media/icons/weapon5.png" alt=""> | **Shock Coil** | 1 | 1 | 90% | 4.2 s | 90 | Kills shields. Delays the enemy guns. |
+| <img src="docs/media/icons/weapon6.png" alt=""> | **Twin Seekers** | 2 | 1 × 2 | 94% | 4.2 s | 150 | 2 missiles nobody can dodge. |
+| <img src="docs/media/icons/weapon7.png" alt=""> | **Blood Siphon** | 2 | 2 | 88% | 5 s | 180 | Each hit gives you 1 hull point. |
+| <img src="docs/media/icons/weapon8.png" alt=""> | **Magma Mortar** | 2 | 2 | 80% | 6.2 s | 270 | The fire burns 4 more hull points. |
+| <img src="docs/media/icons/weapon9.png" alt=""> | **Rail Needle** | 2 | 3 | 94% | 5 s | 320 | Goes through any shield. |
+| <img src="docs/media/icons/weapon10.png" alt=""> | **Gatling Storm** | 2 | 1 × 5 | 55% | 5 s | 170 | A burst of 5 bullets. Some will hit. |
+| <img src="docs/media/icons/weapon11.png" alt=""> | **Ion Lance** | 2 | 1 | 90% | 5 s | 150 | Freezes the enemy guns for 3 s. |
+| <img src="docs/media/icons/weapon12.png" alt=""> | **Cluster Bomb** | 2 | 3 | 82% | 6.4 s | 280 | And 2 damage to all the other enemies. |
+| <img src="docs/media/icons/weapon13.png" alt=""> | **Acid Sprayer** | 1 | 1 | 90% | 5 s | 120 | For 6 s, each hit on it does 1 more. |
+| <img src="docs/media/icons/weapon14.png" alt=""> | **Plasma Fork** | 2 | 2 × 2 | 84% | 5.4 s | 330 | Two heavy bolts at a time. |
 
 </details>
 
@@ -150,7 +150,7 @@ The screen is only part of it: the board is the instrument panel of the ship.
 Retro Gadgets cannot run without its window, so the project has its own **simulator**: it runs the real Lua of the game against a strict copy of the hardware. A LED out of range, a missing sprite cell or a text that does not fit is an error. It only needs [Node.js](https://nodejs.org); there is nothing to install.
 
 ```bash
-node tools/sim/check.js                      # every check: rules, texts, saves, whole trips, random buttons
+node tools/sim/check.js                      # every check, whole trips included
 node tools/sim/play.js balance 6 2 normal    # bots play 6 trips with each ship on Normal
 node tools/sim/play.js shots ../shots 1      # a trip with a picture of each screen
 ```
