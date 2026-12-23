@@ -41,6 +41,7 @@ El informe completo (hardware, fallos del código original, balance y hoja de ru
 | `grids.json` | Tamaño de celda de cada hoja |
 | `tools/` | `rgsync.cmd`, `gadget_info.py`, `build_sprites.py`, `build_ships.py`, `make_sfx.py`, `sim/` |
 | `art/`, `mp3/`, `backups/`, `docs/` | No van al gadget |
+| `README.md`, `README.es.md` | Portada del repositorio, en inglés y castellano: cambia siempre los dos. Llevan las tablas de armas, sistemas y naves; si cambia `BD.lua`, ponlas al día. Imágenes en `docs/media/` |
 
 ## Cómo funciona
 

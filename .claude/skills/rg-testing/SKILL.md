@@ -38,7 +38,7 @@ Son errores: `Color()` al cargar, una celda fuera de la hoja, un LED o canal fue
 Guárdalo fuera del proyecto y ejecútalo desde su carpeta:
 
 ```js
-const { createGadget } = require('C:/Users/Victor/Documents/Proyectos/RetroGadgets/Space Spice/tools/sim/rg.js');
+const { createGadget } = require(process.cwd() + '/tools/sim/rg.js');
 const g = createGadget({ root: process.cwd(), seed: 5 });
 g.step();                                   // un tick
 g.press('z');                               // pulsa y suelta
