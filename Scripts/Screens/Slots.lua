@@ -70,12 +70,12 @@ function Slots:Draw()
         local tint = on and C.on or C.white
         Utils:Text(28, y, (on and "> " or "  ") .. n, tint)
         if run then
-            local ship = run.ship
+            local ship, detail = run.ship, on and C.dim or C.white     -- dim cannot be read on the window
             Utils:Text(44, y, ship.name, tint)
             Utils:TextRight(178, y, Lang:F("Star %s/%s", run.starNumber, #BD.STARS), C.off)
             Utils:Text(44, y + 7, string.format("%s  %dm  %dc", Lang:T(BD.DIFFICULTIES[run.difficulty].name),
-                math.floor(run.time / 60), run.credits), C.dim)
-            Utils:TextRight(178, y + 7, Lang:F("Hull %s/%s", ship.hull, ship.hullMax), C.dim)
+                math.floor(run.time / 60), run.credits), detail)
+            Utils:TextRight(178, y + 7, Lang:F("Hull %s/%s", ship.hull, ship.hullMax), detail)
         else
             Utils:Text(44, y, "Empty: new trip", tint)
         end
